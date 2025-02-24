@@ -1,4 +1,4 @@
-# Create and Attach a Block Volume in Azure
+# Create and Attach Managed Disks in Azure
 
 ## Create a Managed Disk
 In the left-hand menu, select “Create a resource” and search for “Managed Disk”, select it and click “Create”.
