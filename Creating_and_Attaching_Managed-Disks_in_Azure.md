@@ -1,6 +1,6 @@
-#Create and Attach a Block Volume in Azure
+# Create and Attach a Block Volume in Azure
 
-##Create a Managed Disk
+## Create a Managed Disk
 In the left-hand menu, select “Create a resource” and search for “Managed Disk”, select it and click “Create”.
 
 ![image](https://github.com/user-attachments/assets/c690e1b2-299e-4318-b418-6e911a1e54fc)
@@ -11,7 +11,7 @@ Click on “Review + create” and the “Create”.
 
 ![image](https://github.com/user-attachments/assets/ade37472-f1f0-4608-a2ac-4a34a2ba87de)
  
-##Attach the Managed Disk to the VM
+## Attach the Managed Disk to the VM
 
 Go to the VM and in the VM’s overview page, click on “Disks” in the left-hand menu, click on “Attach existing disks”, select the disk ad click on Apply.
 
@@ -19,9 +19,9 @@ Go to the VM and in the VM’s overview page, click on “Disks” in the left-h
 
 After that the disk will be attached to the VM.
 
-##Reflecting the Block Volume in server
+## Reflecting the Block Volume in server
 
-###Create a new partition
+### Create a new partition
 
 ![image](https://github.com/user-attachments/assets/a293e3eb-4a4c-4d84-873b-f77a744a5e24)
 
@@ -29,14 +29,14 @@ Type “n” to create a new partition,
 
 ![image](https://github.com/user-attachments/assets/e9244e2b-0e92-4b5d-9201-839906099dd2)
 
-###Create a Physical Volume
+### Create a Physical Volume
 
 “sudo pvcreate /dev/sdc1”
 “sudo pvdisplay /dev/sdc1”
 
 ![image](https://github.com/user-attachments/assets/ef756b56-40b1-4d30-928d-9c9ec0f691ad)
 
-###Create a Volume Group
+### Create a Volume Group
 
 “sudo vgcreate vg_u01 /dev/sdc1”
 sudo vgdisplay vg_u01
