@@ -1,6 +1,7 @@
-# Backup of boot and block volume in Azure
+# Recovery Services in Azure
 
 ## Create a Recovery Services Vault
+
 Search for “Recovery Services Vault” and select it.
 
 ![image](https://github.com/user-attachments/assets/47964b46-0f55-4769-8059-ab4cc37f1df7)
