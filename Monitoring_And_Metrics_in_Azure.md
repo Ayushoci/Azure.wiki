@@ -23,3 +23,30 @@ Now we can see the performance details of the VM.
 In the VM, select “Monitoring, click on “Metrics” and select the required details.
 
 ![image](https://github.com/user-attachments/assets/265d2249-0dd4-44f0-b082-0d8f453fae94)
+
+# Create Alerts
+
+In the VM, select “Monitoring” then click on “Alerts”.
+
+![image](https://github.com/user-attachments/assets/3e6bda18-1dd7-42a4-8268-4f633e83a61e)
+
+Select the “Signal Name” for which we want to create an alert
+
+![image](https://github.com/user-attachments/assets/01988e39-453b-4a42-8a8f-18a4983ed1ef)
+ 
+After selecting the Signal name , select the below details,
+
+![image](https://github.com/user-attachments/assets/9d32eec6-cfc1-43a7-9218-1496ffc05b1d)
+ 
+In the “Actions” tab, select actions and the email where we want to receive the alert.
+
+![image](https://github.com/user-attachments/assets/18afdffa-b3c5-4593-be4b-98c515f53062)
+ 
+After that we have to go to the “Details” tab and select the severity of the alert
+
+![image](https://github.com/user-attachments/assets/d96580b7-9a36-4fdc-9f31-8630d0766f66)
+ 
+After that we have to click on “Review + Create” and click on “Create”.
+
+Once the alert is set, we will receive an alert on the email we added above.
+
