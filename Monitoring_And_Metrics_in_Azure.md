@@ -50,3 +50,4 @@ After that we have to click on “Review + Create” and click on “Create”.
 
 Once the alert is set, we will receive an alert on the email we added above.
 
+![image](https://github.com/user-attachments/assets/b669ebfe-36e9-4245-8ae0-87337db1a7a2)
