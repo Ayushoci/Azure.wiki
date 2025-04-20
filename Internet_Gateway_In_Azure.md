@@ -4,17 +4,17 @@ By default Azure Internet Gateway gets attached to VM, when we create a VM on a 
 
 So if we want to allow any specific IP to access internet, we can follow the below steps.
 
-## VNet
+### VNet
 
 We have a VNet created on a Public Subnet
 
 ![image](https://github.com/user-attachments/assets/dc08e1c2-6cf1-4b81-8fe3-eb29dd09e2d6)
  
-## Virtual Machine
+### Virtual Machine
 
 ![image](https://github.com/user-attachments/assets/b35d4e83-44ab-4337-9a3a-55b2a53188d9)
 
-## Network Settings
+### Network Settings
 
 Below are the default network settings
 
